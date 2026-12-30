@@ -99,9 +99,9 @@ public class SpCombatClient implements ClientModInitializer {
         }
 
         if (bestAngle < AIM_FOV) {
-            player.setYRot(player.getYRot() + Mth.clamp(bestYaw, -AIM_SPEED, AIM_SPEED));
-            player.setXRot(Mth.clamp(
-                    player.getXRot() + Mth.clamp(bestPitch, -AIM_SPEED, AIM_SPEED), -90f, 90f));
+                       player.setYRot(player.getYRot() + Math.clamp(bestYaw, -AIM_SPEED, AIM_SPEED));
+            player.setXRot(Math.clamp(
+                    player.getXRot() + Math.clamp(bestPitch, -AIM_SPEED, AIM_SPEED), -90f, 90f));
         }
     }
 
