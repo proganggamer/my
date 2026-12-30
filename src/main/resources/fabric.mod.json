@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "spcombat",
+  "version": "${version}",
+  "name": "Singleplayer Combat Test",
+  "description": "Aim assist and triggerbot against hostile mobs, singleplayer only.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.spcombat.SpCombatClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
